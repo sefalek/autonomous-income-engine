@@ -56,14 +56,6 @@
     "opportunity_score": 52.2
   },
   {
-    "source": "google_news",
-    "title": "The ZAR App is a Solid Alternative For Receiving Funds as an African Freelancer - Tech Labari",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU9DaW9QeV8tUk9zRFJoekNORkdsTWlCUGVJM2FOOGtRNndLX0JPV3p4R29SYW81Uy1rbkN0N1lhcVRsX2V5WGJueGNKeWMwZVFfeHZkQy1mRV8yNmRtamFra2ZrcWVXNlJVS0M3Yk9oaDQ1cVozSVpTbURMemJDMXE2TEpEWEZhVlZrZVd0SzlaS3RZRWZKeEpuRlA1ZUlYa0FxWENn?oc=5",
-    "summary": "The ZAR App is a Solid Alternative For Receiving Funds as an African Freelancer Tech Labari",
-    "score_hint": 0.0,
-    "opportunity_score": 50.0
-  },
-  {
     "source": "hacker_news",
     "title": "Small business rescue earned banks $10B in fees",
     "url": "https://www.npr.org/2020/04/22/840678984/small-business-rescue-earned-banks-10-billion-in-fees",
@@ -81,17 +73,25 @@
   },
   {
     "source": "google_news",
-    "title": "From $200K salary to $20K freelancing with $150K in savings — experts explain how to avoid draining it all - MoneyWise.com",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjdzaXloZ1RRZmNEVDhZUGE3dFk2c2Znc0plUzhaTG1Xem02M3B1bkR4OGpKUGRFZG92OE5wQkZabHlDT3VIWHlkTWFQZ1ZDWHE1RUptNXM2TjY3MjEwMDBOSmYwaVBSbDJLSkdKeFU3TXVZSTZjUDB0UGJsZ3lKYzVWdW1iM1BvMUUzdExMeldfNWt3bGVCbDc3cng?oc=5",
-    "summary": "From $200K salary to $20K freelancing with $150K in savings — experts explain how to avoid draining it all MoneyWise.com",
+    "title": "How Montgomery County Uses Its Alcohol Monopoly to Squeeze Small Businesses - Reason Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPajVJUDVlSnZ0Vm5mSlJCZi1Dcy1UWjB6RXVtdGw5b2xDaFFPNVhub256WEJhN2ZuNmRpM3U0NUJqMVNuRGNMaVNROVhvQXNjUHFLc2I1RGhmV0VjVHgwYlg1Q0IzSGo5ZDZ6SDZpOExWbkJHbV9xSTd6bGM3RGxUcEFqVjFXbnVYazFGTlJIQXFsamkyZVJKVEpjZHA1UGFVLUpjOElOSHJLUQ?oc=5",
+    "summary": "How Montgomery County Uses Its Alcohol Monopoly to Squeeze Small Businesses Reason Magazine",
     "score_hint": 0.0,
     "opportunity_score": 46.0
   },
   {
     "source": "google_news",
-    "title": "Opinion | Freelance journalism can be brutal. Here’s how successful writers make it work - Poynter",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmJ2bFdsN0FPTVpqX3RoYWVUT2ZtZ2R6Qi04T2hOTHpSNmlySVR6dGk4cnNOV1dRRDE1dENGVWhBYl9ib1lVRW5MRTZNR2piVlJvQ1czV1hoSHB0S240ZEtHVzNrcjBheTBIWDZiLTdJVmszTk5XZkFMd21CQlBPRjZfNERnSFFuamc?oc=5",
-    "summary": "Opinion | Freelance journalism can be brutal. Here’s how successful writers make it work Poynter",
+    "title": "How a freelancer pitched a feature on the rising fear of childbirth to Women’s Health magazine - Association of Health Care Journalists",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1ZKMGU3bzYwLWM3dXUwTXFjUHRJVEZlb2djZ3R4elNFd0FCeEttNHQ2Ym04NEM4dVpOd3ppcDZMdkktRXlHY00ybE94NGk5MUtRRE9wWVFQRlJ1U3RFUFBHakVzNEdhMDVENzlIVWdzdnJXMmd5SzVQQXBmVHduLXVlR1k?oc=5",
+    "summary": "How a freelancer pitched a feature on the rising fear of childbirth to Women’s Health magazine Association of Health Care Journalists",
+    "score_hint": 0.0,
+    "opportunity_score": 46.0
+  },
+  {
+    "source": "google_news",
+    "title": "From $200K salary to $20K freelancing with $150K in savings — experts explain how to avoid draining it all - MoneyWise.com",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjdzaXloZ1RRZmNEVDhZUGE3dFk2c2Znc0plUzhaTG1Xem02M3B1bkR4OGpKUGRFZG92OE5wQkZabHlDT3VIWHlkTWFQZ1ZDWHE1RUptNXM2TjY3MjEwMDBOSmYwaVBSbDJLSkdKeFU3TXVZSTZjUDB0UGJsZ3lKYzVWdW1iM1BvMUUzdExMeldfNWt3bGVCbDc3cng?oc=5",
+    "summary": "From $200K salary to $20K freelancing with $150K in savings — experts explain how to avoid draining it all MoneyWise.com",
     "score_hint": 0.0,
     "opportunity_score": 46.0
   },
@@ -105,89 +105,81 @@
   },
   {
     "source": "google_news",
-    "title": "He expected a small-business loan. He got a 7-year nightmare - NPR",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2tBNENsU3J1dzdKb2J6U09nenUwN25JVEtNSGNwcWlRQU1xT0tXVGJwaFgtNXFVb0Ixc0VuYndVSmhnczNwdjgtak56MXlBN3pwb3Q1ME1uSTlkVkZGZXNCQ3lWMUkwSmdNY2pzeE11cHdyZGs1QWhaLXF3OFZWaUJNd29NdDdOdEEtXzVjQQ?oc=5",
-    "summary": "He expected a small-business loan. He got a 7-year nightmare NPR",
+    "title": "The best Black Friday home office upgrades we've tested - TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenI5RUJpcHgyNjAzdTVlLV9NQkJsZURRSXM2RzgzdmtDQXNiYWw0ZmEyR0RwWHl5VXV0d0ZmeHdPeEVYSDVJb1djWkw3MEI3b1l0UGxtaS12RFhtaURKN1VaN2VsRmRyZ01xM3VOQVhwWmRtSl8yVlkwcEZxTkU0YnhCWG5oUWtwYktaQjhhcHVPXzBIdmhLNDNHRE1fRlNHMlE?oc=5",
+    "summary": "The best Black Friday home office upgrades we've tested TechRadar",
+    "score_hint": 0.0,
+    "opportunity_score": 44.0
+  },
+  {
+    "source": "google_news",
+    "title": "Twin Cities small businesses prepare, reflect ahead of the holiday shopping season - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkJuakw0MFU2MDdZNkxRQ1VXMDNtU3pGelBiTVpUNlNxcURSMHd6RVBoaFRPQ3N3b0x4aFFMUWlFVVUzaUFLbVNQWk1CUElMYjF5ZXVVb2s2U05lUnAta243ellPX2FoNko4REZWeDhvOVNWVS14RS1pWWp5cjhYT2FRQnkta1RHc21sTUpmMUxLMXlSLTAzbFZtYThTTlU5OEpJWXRQZlYtSldQcXNCbXp3?oc=5",
+    "summary": "Twin Cities small businesses prepare, reflect ahead of the holiday shopping season MPR News",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Anthropic IPO signals ‘beginning of a gold rush’ for small businesses, biz tech CEO says - Fox Business",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjVQWHNJMWw0Y21HYTVDN0lhX0ZYQS1FdzFCLV9nbVRzS09jNFN5UXRaanhHM2tXbGJkVGtlZVdMMnlTa2RTR29MUU1KbXVkekg1X19VeU5ISGJCbG9FRU5nSkNrZG1MWFJBaVZWY3pGUm5vUmZUWl96aWl6TVNDcUFCOXFxRmlYTFhRLTlqdTQ2S2FWTjJ4RWNBbnlVS2dtemlUSF9nOVlpZFpONElOdUhB0gG3AUFVX3lxTFBNVVBhQ1VSV2VIc0Z5OTJfSU1FUmc2UVFZNDJPX19TSjgteXV4QWxmbDZQWGQwa0M3S0tLUTY1V3ZTRXhUTmVNLTNBSk15QTRuQ1ZzSDY5VkFVT3laUl9XemZJVWZBVG9TU21UaW1US3JvWGZ3dGpiakppUDJobkQ2NW5lVGxEZUdCTlBnaGhEVWNvRE43ZTEySTBZaDJ6VzFuY08xN2FJRkFWUzI1Rkg0eEljUHl0OA?oc=5",
-    "summary": "Anthropic IPO signals ‘beginning of a gold rush’ for small businesses, biz tech CEO says Fox Business",
+    "title": "Another Local Business Just Closed. Who’s Next? - The Santa Barbara Independent",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcUJ2TVRxQ2pUamg5eGc4bnAtSVpSWXgzUmprM1JOdnQ5NEhPWTY4TDM5ZVFhRzdzQnZRbk9CWjl3ZnAyaEwxLUhvSEU3UnNmbDNCbV9ETklGRC1QRjlmNXRsaEUtMmFuVWxSTU9yOV96ODZGTnJrMDlBWUszdXlWdWJXQU1WOFdxWEQ5Xw?oc=5",
+    "summary": "Another Local Business Just Closed. Who’s Next? The Santa Barbara Independent",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "SBA proposes a roadblock that could impede the business-owning path to economic opportunity - Crain's Chicago Business",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWThPTDR2RTF4TDJBTHFnUVoxMGlKU1dNV0pmTjZUUVNLN0xLenNqT2VQRGVKUTJjTmFqNlVkRjNiZGdjN0xyZE5qb2RTQlR5Zy1zRjVDYjFCa2dLTlhJWG9oWEVwRmN6RnljWDZkZHpFUDExUmMtYmVXdlFXdUJtbVJhSFhsSkNVeGpyRDNDaF92YURqSmJ3?oc=5",
-    "summary": "SBA proposes a roadblock that could impede the business-owning path to economic opportunity Crain's Chicago Business",
+    "title": "'True community asset': Family to open new Lehigh Valley book shop on Small Business Saturday - WFMZ.com",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZFBZNTVaRnh6UHBpSU9ON1JtZHJ5dDl1a29vN3lCejhwZWJfMURxaVVkR2VKUHpyUDFCYzNNQ3Z4aU9GU2ZocVlUeS1lbHBrNWg4UndoLVJNOW5CNHd4QXM0SE5ROS1oQ2NzMUxfejdpR3NINlZEQ2pQY2ZxTDZxNGVfRDZlVFRqRXQ0R1VfUUVySWY3UTVNRUxrckJkcWNFaXZBdGhzOHFKVlNJekRGWW55QjlmbWtiRWsxelpUaDhXWEZRNVBRV05CcEJPMnVOM1JhY1lqdkVocEtpYmFRektXdS1oQy1QZTRIenVYOFFEWERI?oc=5",
+    "summary": "'True community asset': Family to open new Lehigh Valley book shop on Small Business Saturday WFMZ.com",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "New NASA Seed Funding Primes Small Businesses for Innovation - NASA (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWtUcTRFbW53NHFueXdmaWllcW9mSFBmNF9EQXFzQzlNZWh3bDE5QlE3NWZOTEN4SXptaEptMlhCblNoWnRFeTVIcThGa1NsS3JBTjJnd0hGRHROUVl4aUUxT2sza3FfblRFZmJybWFaSTdTQXNZNTVqNzlxSTNINkJMb3k3cUlpZkREVFNVRE5PSDgwS2ZqZEpVam0zdTRZZEE?oc=5",
-    "summary": "New NASA Seed Funding Primes Small Businesses for Innovation NASA (.gov)",
+    "title": "OpenAI is offering small businesses free AI support - and up to $8K/mo to experts who help them - ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5",
+    "summary": "OpenAI is offering small businesses free AI support - and up to $8K/mo to experts who help them ZDNET",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "OPINION: Louisville needs more owners, not just startups - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHkwZzNHVjVPZXR1QUsxN19yTTZ6SDgwU2FrTjBVWmVzcXJvTzFzWHVxZTIwVFEtOWRmRkMwOXNTcHZYeWM0ZDR5TlBmMU1HeFFtcmpFbGsxMWdNNUVSVno3M0FKaGI2QTVXV1M4TkRTbC1UdUZuT28wYjlEOWx4YVo0V28xb01MNVJRdDJ2ZktqaExPbUZUV3NaSG5KWVBuZnZMaV9yVnlaZw?oc=5",
-    "summary": "OPINION: Louisville needs more owners, not just startups The Business Journals",
+    "title": "Priced out of Maryland: Small-business owner worries about rising costs, fees - Baltimore Sun",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEtOZ1dTZ0o0bU9oVkhacm9zai1YNGZXOUtZZVJyMnlnc3pELTR0NVJIbzc3RG9qNDVGRFZtUFdBcE1CUks2NVRoYTUzSEU3Q0xJSzRHSUt0ZTQwVUVNcjBwN3BQaEJmX0RBbnJEaUhhSmEtc2Z3elR6VXVzSUkwYWJfLXhueVBSOHRYeW03Uk9faF9zd1QtdTIxRGxxdW16Y2REQ210X2h0OFZxeUpuSnNCT0xoakE?oc=5",
+    "summary": "Priced out of Maryland: Small-business owner worries about rising costs, fees Baltimore Sun",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Des Moines small businesses distribute free Thanksgiving meals - KCCI",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGdOemVtUnVhNkhJZ2pwMWdLajZBRGFzR2x0SkwwXzBUU09GTnZUMDktaHVCTlcxY19Jc09LTWNZQ3RnUU9vU3VRXzhBYnd5b1IyWWMyU19qZHlDYlVIcnJVYVN0SFptUnV4NXJlNmM2RDFzeWdQU2FhVS04bUMzcklIeGx4WHhvQVBCWG9sS2g5SFdEcmtoLUZHaXlWVGhJSXc?oc=5",
-    "summary": "Des Moines small businesses distribute free Thanksgiving meals KCCI",
+    "title": "Electricity prices skyrocket for small businesses in southern Butler County - Butler Eagle",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3ItcnJsY01yZUN1SXdVUWRFdHV4VjQ0Y3JNSU1MWnZkekRYYnV5aVA5MkFhTmlHc3NQczY1ZDZadjJKYUxJNTZFTVJDN0kxeWhyVUl0WnVLREFxUjBQWER2dnNuZWlWdUNPejhMbDdEaTV3azgzdWxjNkJIVllzanFrR2JYZXI1TVBSSUFZcEw2a295STVsSmNrX08tY0gwMDYzcWlWRGdJT0M1TGRSRjllbw?oc=5",
+    "summary": "Electricity prices skyrocket for small businesses in southern Butler County Butler Eagle",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "A Kentucky Holiday Market Draws More Than 30 Small-Business Vendors Through Thursday - Yahoo",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWRJb0Z0Smp6UFlILU1fM01tQWdQLTdfbG5IbmZnRExlbGRTX29mMFE4WGVTYVczY09mRlliRVNCaE1QT2otdXBRQU5zTkx0bVZFZldnLW81Uy1DMC1tcDVjei0tVHlpRUNENEtWSm1LbzZTbktKTkdvTTNzVDNWYVhVbFJLYmpfQlZtSUowTEpUdGpO?oc=5",
-    "summary": "A Kentucky Holiday Market Draws More Than 30 Small-Business Vendors Through Thursday Yahoo",
+    "title": "South Downtown shops count on Small Business Saturday after months of work - FOX 5 Atlanta",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW85aGZKMTVVZW1iRXlnY2M3dy1SaVB4TGt2RU1YQk5tcDl3Q3BNbWkzZWVnWE9VN2JVaC1TUmZqXzFyLU0yZVl3NVVTSksxT3BXU0ZuQ2JfbnRMdjZuMmd3dERXSUFoaFB1YldjdUVfaFZXQmh2Ry1ZM3NOdG54NVV5TVZpWnpVN3pEamdrYkNqU251bFNVUmlRVmZzZkg0c3Vz?oc=5",
+    "summary": "South Downtown shops count on Small Business Saturday after months of work FOX 5 Atlanta",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "‘This has been my lifelong dream,’ small business owners share what farmers’ markets mean to them - WHO13.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMnRSMW8wdjBnTUhkNkpSN2NJRzBJbHg5WTN4TzZJWmpZZzEzd2tlQ2puYTBrbWFUS3Fsbl90N2htQk9OcndEVHB1eS0zZFl2WmZqM0RoSnVxQ2F4aEk5SVBINi11RkFrV0RERGFnSW1za0JHX3BBYlNqbXFsUzJ3NUViamhVa09XLWtZclprTk1jb1JhekNqbXBRX0xoZUhQSE1yZEdySVk2Y05rZXZNSUhIOUFlN0Fuak9fekhMUnpPd2xOWFE00gHMAUFVX3lxTFBFQnltUnZsZmszNnRkWU1rWW5wc2RKOXhhc0tJc2ZmeThsa0pYbUVfQ1JYcGdDMEVLSW9RaDMxQ1Q0ZXZHMWJkc0VvcjlWVno3a1Jnb01NeVBxd21id0Z6eU9UNS1pbncwMlhWS0xONEVqazg5a1k2QWVnSm5Md3FvMHZmSkg4N01Gb3g4TjJ5Qk1qNEFTWHN0Y3lhaTRxQlVXRThDQTV5djdvRHp3b1JVckZaeldpeHplWFIxV0Y1Ui10YVh5U1ZRdHhKSg?oc=5",
-    "summary": "‘This has been my lifelong dream,’ small business owners share what farmers’ markets mean to them WHO13.com",
+    "title": "Small Business Saturday is ‘something to celebrate’ for La Crosse businesses - Wisconsin State Journal",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlgwNzZzUFJwMmVvUEkyVC1uYllZNDJKRVBSOXJtSWVYTl83QU9DOTNZdzR0Y1ZpZy1GYURKODZZSXhKbjlBZ185Mm43alFMV0JkTFRvUlBLbTVUdzdRQkoxRGI5MTVhVVBoVFZWOUowZHBGUzNEUkZjckdFQjUtX3ZaeVNIQnFNcDVZYUg1ejctX2tZeU9IdVJnT29ZbHJR?oc=5",
+    "summary": "Small Business Saturday is ‘something to celebrate’ for La Crosse businesses Wisconsin State Journal",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Carlozzi: Shop local on Small Business Saturday - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3VWVURGLUFhdkJTRS1YZ2xzY1k5QUkxNEstSFAwbEZTRHhVT25BSFp5cV9DVkZTRXJBWkZyNkNuN1lGTWNBNTI1ZTEwejQwS1hPbWdnM3ppWVlmVnBKRVJXQWJqQmF1VHM0Mm1CTWlFdjR6eFlBVmxnTXprbURGNkRJek1taldETDhvbklGYmQ?oc=5",
-    "summary": "Carlozzi: Shop local on Small Business Saturday Boston Herald",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
-    "title": "Congress Explores Crypto’s Game-Changing Potential for Small Businesses - Small Business Trends",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3VvNEZjd3hJUUwwU0NRSTR1VnIzVFBKQnNpZmpsMTZYS2VqNmtpY1lDSWN4LU9ETHB4dWJuMnQ3RVF1aV9RZHRZZ0tfNkktR0dwbTB0enRodlRyNlN2cjR6eHlvSndIYnkyd3VoN2lNcDBOQnRiamk3VmhRMXRwRmItVTViNXNUMTNjTldIYmh4bXRLMkc5REsxc1ZxalE?oc=5",
-    "summary": "Congress Explores Crypto’s Game-Changing Potential for Small Businesses Small Business Trends",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
-    "title": "Work at the Frontier: AI’s effect on freelance work - OpenAI",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jbjZqUWRlTUJ3MkZPVlYzd2hSb3A2aDlBOG5zckhFZjVEZFlQc3diU0lxOVhwLUFHTnNRMy1SSlgyRGxhOVpsV2w4MHNFOElOSFBQRlNnSDV4eDloc2V0R3lnUQ?oc=5",
-    "summary": "Work at the Frontier: AI’s effect on freelance work OpenAI",
+    "title": "9 great gift ideas for freelance writers - Association of Health Care Journalists",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnQ3ZlJjYzhTVnc3QWJsaG5KNW03UzVJUDlTa1ZFbVA0aVQ5OEYzZmJnQmh3ZGlydzVJUVFqZ2NrNFNRejZJRlBXSXN4X2M1RlhuS284WEhJQlRXWGNOY2ViMnozeWFCVnd4dWVySldnNHZOMVk3R25uRl9fNklQSGFXNDh2aUxaZy04?oc=5",
+    "summary": "9 great gift ideas for freelance writers Association of Health Care Journalists",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
@@ -201,42 +193,50 @@
   },
   {
     "source": "google_news",
-    "title": "Fiverr survey finds 75% of US employees may freelance full-time by 2029 - Quasa.io",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk1KWG1QR0xsMVBHeUVQMGE2UGY3cTN1MEloRWNEWVcxZzAxY3FMdEtUQnNtZGc0QnRXWktpUVhlWUlVclIyd1l5emhWM0pBT1Y2WG9Pclg0Y1Q0WjNjNER3NG9sWjNmOEh3em81bDZKTmFrMy1VRU1pb0lzTnV1WVAwV1N1emg2Y1VmYUY1RjY5U0ZXUWpudGpGMA?oc=5",
-    "summary": "Fiverr survey finds 75% of US employees may freelance full-time by 2029 Quasa.io",
+    "title": "Work at the Frontier: AI’s effect on freelance work - OpenAI",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jbjZqUWRlTUJ3MkZPVlYzd2hSb3A2aDlBOG5zckhFZjVEZFlQc3diU0lxOVhwLUFHTnNRMy1SSlgyRGxhOVpsV2w4MHNFOElOSFBQRlNnSDV4eDloc2V0R3lnUQ?oc=5",
+    "summary": "Work at the Frontier: AI’s effect on freelance work OpenAI",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Fiverr Survey Finds Most People Will Be Freelancers By 2029 - TheFutureParty",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWo4eTVvRjVmVWVPS3Btb0lYOTFhZElhcEQwakhoaDFNSHJ3TWViRUVvLTVVeXBxUk1MZ09iN01hc3VJSlZyd3VWOEsyLVBfdm9YWkhhRXNfNkwzNFdlaGpvLVZEb1JFemduU0NacGNPOG9LZjc0OVhYR2lYY3I5VUFIc3J6NjFYNW5zcUFrejN4VFU?oc=5",
-    "summary": "Fiverr Survey Finds Most People Will Be Freelancers By 2029 TheFutureParty",
+    "title": "The freelance grind: Navigating the challenges of creative work - The Columbia Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFVpRldSV0NZV0tDak9kZ2g5c0xuRml1azk1VWYwdWNpbENVYXJTZXBuV1lwWnlGUDZhLTY1Y09KOWVXcG9wWFI1UkRLM0FuMk93azFOdFBvRkJFZzN3RV9fTDJQeF93S3R3YkN5Vk1hN2daT0tKVDBqU3hGQW45eW1KbXlqUl9lZzVpQUJWSWpLQzNfb09qSU9WZU1KY3ZMNEE?oc=5",
+    "summary": "The freelance grind: Navigating the challenges of creative work The Columbia Chronicle",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Laid off? 10 tips for accidental freelancers - Association of Health Care Journalists",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS0g2YnpVVGtGOUhaMTVlX2pRdnZsYUZjUWJaVXRndk5IQ0lwdUhDcjJZVjVlRDNub2hPaHA3V21zdlE5ODdQQzN3M1BzNlVxOUFWMXc4c2RPajh2Wm9YZlVhVThaRVVKcUJlOUFrU0h3bHFvYkZ5RjVFeDcyODVSNDExbTM4ak5GWk9Id0N3QQ?oc=5",
-    "summary": "Laid off? 10 tips for accidental freelancers Association of Health Care Journalists",
+    "title": "Burnham signals plans to extend NDA protection to freelancers - Arts Professional",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVc5N3RCUElVb3FlNk9famZZbGFyZnVMR2RNQmxaUGpjX1J4QmUyV2I2Vkw5c1QxR0NFQjhidTQ3d0ZHWTVUdDhqZDRuVlNlR0FwWFlCRE9NQnVQYjdQaC1RWXd4UXg1WlNRRVZaZWk0SGhDT1MyTnRjT2gyYkRmelB4SDY2a005bE40OVR5QXU4MFZ1cmNjcEFTTzlYQ1NNTlln?oc=5",
+    "summary": "Burnham signals plans to extend NDA protection to freelancers Arts Professional",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Freelancing isn’t free - Fast Company",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GZGtkUzczQUNWUVFhV2NDRTNFWWoybnhEN0FJalNKb25CRFZlc0lYMGw0NkQyUEg5eDRuMWMyclppWnkxa0l3eHh0Ml9wSnRBZmw5bHUtUHJFX0czcW55ekdsdGdld2FxM3ZSMA?oc=5",
-    "summary": "Freelancing isn’t free Fast Company",
+    "title": "Freelance.com buys FinStart as nine-month revenue hits €812.5M - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlFsWXYxaEp0Z3pwMUhhZTFWQjE3cGt3cHg5M1F1UUhmM1d3alJObF9UdVZ5VFZHU0NDaWVMaXRrX2ZLeFg1akhGSjR4Q2QxUDJMNDhvQVNQZEVoWG1wbHNEY1Bvc1dVc2pqbnZRSy1SNWl1bXlOb2JDWUh0NlNLSnFLbEtYdGFKN0ZRTTE5TVdicC1BNGtkY0FUQQ?oc=5",
+    "summary": "Freelance.com buys FinStart as nine-month revenue hits €812.5M Dealroom",
     "score_hint": 0.0,
-    "opportunity_score": 33.4
+    "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Freelance Forward - Ithaca College",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oVGJvMmZ6UDZjUTFoNFRTSm8tczFHYXBDTW5JZ2RTMHVqTjQxMzJJdXFzUlRLNDFhNlk3RmR2R1FIV1JOWjR6R28zNlRwUEVxeEpxYzByeWQ?oc=5",
-    "summary": "Freelance Forward Ithaca College",
+    "title": "New York Times requests its freelancers to skip Photoshop's latest AI-filled update - A.V. Club",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkV5dzFGdzR6eEJFNDBUc3cwcDVKcWFYZDA2cENlOXNFc2pxbF9EVldlYWJ5YXZrUWEyMkpOVUF0OXlUaXplUFE4Z0JaaE1FSDJFTm5nNXZCQ1FGYUVsSjRKT1JVdVdUYW92UjdYRGtKVzVtd19QcnJSblc2dXBhOWR1d191VktrRDUxckNn?oc=5",
+    "summary": "New York Times requests its freelancers to skip Photoshop's latest AI-filled update A.V. Club",
     "score_hint": 0.0,
-    "opportunity_score": 28.6
+    "opportunity_score": 40.0
+  },
+  {
+    "source": "google_news",
+    "title": "Can freelancers really deliver client sites faster with an AI website builder? We tried it - Stuff",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWxzOHo3OG9FSXgzQU1Vd2FzN0hxT1JWcVJIT2JBdTNaaFptb3pWYzNNM05OcEZRbVo3SnFhSTJfaXozY2pXVV80ZjJENVlSU1hFM1dSVjRRaGFRcGNxeHpHVmUyUDhNdjhRRHc2amh5MDZLVFZkWXVXYnZXVnJLSHNZajBqVkRjLWdpMGJqdGxfbWhPQWVlcHNqZW8zNzlsMzlaUTBBS01udFRnbFkzUkhCbV91aFdQaTN3OQ?oc=5",
+    "summary": "Can freelancers really deliver client sites faster with an AI website builder? We tried it Stuff",
+    "score_hint": 0.0,
+    "opportunity_score": 40.0
   }
 ]
