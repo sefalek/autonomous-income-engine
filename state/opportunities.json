@@ -8,6 +8,14 @@
     "opportunity_score": 65
   },
   {
+    "source": "google_news",
+    "title": "Mayor Mamdani Unveils “The Great New York City Gift Guide” to Help New Yorkers Shop Small and Save This Holiday Season - NYC.gov",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbFBXWllybU5zMnNVZWVuMFBsM0dwcmdqbkthR01mdE5Jb1lMYmMySHJJa1dndUtqcmR1VzdNOGVhYnV2OTdUb2JNU2kzanpCdFA0VVA3WGh3dERQakNnMnRnN2dIb09qZ1NzdURjb3RRcHB3ZTdhcHVWOTNhRnhVZUdwU1RJcnRVdjMwNlRFWjh6MnM4V2xEamJKUEJhRHlIU2tqdTFwV0tZbWswcTNZUQ?oc=5",
+    "summary": "Mayor Mamdani Unveils “The Great New York City Gift Guide” to Help New Yorkers Shop Small and Save This Holiday Season NYC.gov",
+    "score_hint": 0.0,
+    "opportunity_score": 56.0
+  },
+  {
     "source": "hacker_news",
     "title": "Small business owners say they're pressured to hire off-duty cops for security",
     "url": "https://minnesotareformer.com/2023/10/17/small-business-owners-they-are-pressured-to-hire-off-duty-mpd-cops-for-security/",
@@ -22,14 +30,6 @@
     "summary": "",
     "score_hint": 430.0,
     "opportunity_score": 55.8
-  },
-  {
-    "source": "google_news",
-    "title": "How to Get Into Freelance Digital Marketing: Your 2027 Guide - Coursera",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SeGRzM1RlMlBVVmRkRXM1eUhFQlZROFpUWUJoNjlXa0tCYWdORFpNUU1YX3lqMHFNeC1STEFGWXBSYk5wd01uQ3FyS0lPa2xMRW1SMWNybkhqT0V4N1l2cHdqUE1QR0ZnN0JkbjVBWnFHQQ?oc=5",
-    "summary": "How to Get Into Freelance Digital Marketing: Your 2027 Guide Coursera",
-    "score_hint": 0.0,
-    "opportunity_score": 54.0
   },
   {
     "source": "hacker_news",
@@ -80,6 +80,14 @@
     "opportunity_score": 48.6
   },
   {
+    "source": "google_news",
+    "title": "1TCH Releases New Guide for Freelancers and Businesses Withdrawing PayPal Earnings to USDC - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDhIU1I1bncxOUJ4SExRbU41Zl9IbkFLUzZpZ0xVcTBqa1dJVHY5eFp4bFhfaEltUU9lUjk2cWJBT2RVSG54LURLMC1lX3dzNkZTSlhXckFydnZiMXdjc1d5NmlUWDN1d1JoZTl2Z2xwRE9uOHBpcWdBYW52YmVmRThXaC1LLWhoZDVWc20wQU5Udm9obzFLRXphMWVaS2ExNWJLRExZUmNJVGs?oc=5",
+    "summary": "1TCH Releases New Guide for Freelancers and Businesses Withdrawing PayPal Earnings to USDC Yahoo Finance",
+    "score_hint": 0.0,
+    "opportunity_score": 48.0
+  },
+  {
     "source": "hacker_news",
     "title": "Apple Announces App Store Small Business Program",
     "url": "https://www.apple.com/newsroom/2020/11/apple-announces-app-store-small-business-program/",
@@ -97,9 +105,9 @@
   },
   {
     "source": "google_news",
-    "title": "How WHS Junior Case Bishop Built a Freelance Business While in School - Waukee Community School District",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0VJWlNjZGRsNVBiMl9mcW96cm5rM214Vi0tWnNmc0YtSXdMTGxnUTNoT3dVV2ZSVzUzZ3FXVmZrdTdHb0kwY1dzeGx1SjJoMk1DSURfRDY4ZXJkdk5oNnJLZHlhc3g1UUN6T0N0UkE5OXA3ckRVYWY3Mm9McXlBTTFwSnJyODFfSTY2bmxIWUpOQ0g3ZlhtUWp0VGprTjBjMVk0bktaOFNzQUJLMm14M0psUQ?oc=5",
-    "summary": "How WHS Junior Case Bishop Built a Freelance Business While in School Waukee Community School District",
+    "title": "How Joe Milton’s freelance ability changes life for his receivers, his O-line — and the defense - Inquirer.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2sxUk9tNEtERzN4dzRDbTcwekdrRlZ0Q0tfY2FFT1lHQk02bEdRVG9USWhkNmpMdWZVOTJWOHRPbllOakNteDBoellSTkV5OGlpclYwSFdWOXJ6UENpREduQWJPdXRVVUQxNGkzaTFJVy1OZXJwN1VBOTZ0ZXlyUklSVjFIaHZENzRJMkJhZlk5cW1uSnZFcFdFY3hMUTg?oc=5",
+    "summary": "How Joe Milton’s freelance ability changes life for his receivers, his O-line — and the defense Inquirer.com",
     "score_hint": 0.0,
     "opportunity_score": 46.0
   },
@@ -121,81 +129,73 @@
   },
   {
     "source": "google_news",
-    "title": "OpenAI Is Offering Small Businesses Free, Hands-On Help. These 4 Types of Companies Aren't Invited - Inc.com",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1labXlRM2hZWm8zendoU1hzak1zZ1Nud0tOTE16WXRVQ21PbXdPNTJKamo3eXFHVERhemlEZUNxbzRqcWJjcHhhWTFOMmlNUW9wTUhwbW9ZVTg3UlRvRlZFUTV1cUpua2dReHl6QVJjdlUtVERCWXJvd3MwWXhnU1ZXT3U4bmpiMjhGcGZaQXhRQlM0WHFYY0NyVzZncmkx?oc=5",
-    "summary": "OpenAI Is Offering Small Businesses Free, Hands-On Help. These 4 Types of Companies Aren't Invited Inc.com",
+    "title": "AI is worth about $47,000 to your small business — unless it’s more than 8 years old - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSy1Ycl9VQ3ZKU01DTkZZVnlDQmdmTXBfZU5OUXd2bGhXTGF0UVFzTlVMUXF6MXkxd3FIYk5PQVFsRWg0cUhaV2N5U0x1UWwtZmFxZ0JpcGpvVVVKYmttMzM0bExMdkVkVUcwWXN4c0hOdmxkTjd5TjhOdnNzeTRVcFZ4aTNySS1ITGZmR202NlQzWGVXMC13Sw?oc=5",
+    "summary": "AI is worth about $47,000 to your small business — unless it’s more than 8 years old Fortune",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "2 Bloomington entrepreneurs celebrate a successful first Small Business Saturday - WGLT",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUlsd213el9yUGxCWG9zeEFHMl9udkQ1am1BWk50LUliMXNNTVVSdnZvVzFiZ1BQNTE0M25hNGd6TEw5cmZnTGxKU3FzN2RyMXJZUW9UMnU2a1lfeGt4YnAwUlEzejRCWTA2ZnNjUWowamVOVnVIMDh6QWNHUFpFNGJoeTQtTDlvWTFyYy1SNW5wQy0xUVVVV2lLcEYxZFlBSE1ySHAyaXBJYXVYZWZwZmVINkZDMjZyRUt4Vk0ycjBGMUNfcXloaVVSVG5iT1RM?oc=5",
-    "summary": "2 Bloomington entrepreneurs celebrate a successful first Small Business Saturday WGLT",
+    "title": "Small business meal prep service announces closure of Dayton location - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDRkTzBIZk9acHd2Z0FMeGRWbGxET09GbmNOcjlJU01RV2FBbmF2bXAwMTlLdUlGTDVyMHVJMUpvOHA5UE5BdTlGZmE4LURUdWs5NlE4ZWNjUU5aN1JXUVA0Z2FYMjYwamFMYXl3bk9YLUNPOTlLUThSbF9sS0k5bEFsb2NsSVQ0eXlzbHRR?oc=5",
+    "summary": "Small business meal prep service announces closure of Dayton location Yahoo",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "City Council bills threaten small business in East Mount Airy, Lawncrest, and Olney, Planning Commission says - Inquirer.com",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGFlblRwbloxZERTX0FSVldsSHV4VnF1dXdDc3Fic1pESEQxZHZLaTVDZnRVS29wUHRFU085NEhMSTlwaFZQT1JTanpoQ1c1TG1kd21NSHJnc2tRTGk1V1RhaUVEZDZBdlFvWGx5eFZkdmlSU0NuMF9oUzJrcTdLbm1RVUJhMXhIYkxCdDR4VVpiMkZoT3pUUFkxakR6LUNsR2luU3Y2dw?oc=5",
-    "summary": "City Council bills threaten small business in East Mount Airy, Lawncrest, and Olney, Planning Commission says Inquirer.com",
+    "title": "Taylor Swift Wore a Vintage Sweater From a Tiny Kansas City Shop. The Lesson Isn't Luck, It's Preparation - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQlRFTy10Q0JibmZHNHJ2WDlIbUNyakhTT1BJZDlQTzRadmc2MkpaWUxHUEdTQjBGb2dqM3EtaUlCa1lRN2VMN2FQNWRkX2t6YWlFME90eTV0cldWa0tYZGtfVkZSTGtIanJpc1Y2TFdsUWVVV0dERkpXc0YxaEVCU0pCdlh4S0xFQ1RNOFFKRE14Z19pUHdnMHpsVUJuUjNleW1VYTdRbnU4NzlpMkNwb3p2OHAycm9LaWZkU0V3TQ?oc=5",
+    "summary": "Taylor Swift Wore a Vintage Sweater From a Tiny Kansas City Shop. The Lesson Isn't Luck, It's Preparation Inc.com",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Small-business grants you can apply for in December - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkQ5eC1Zb3MwTkh3ZkVyZENqb0xnYnU4WmUwZm03bHdKYnhRaTBrWUp1WGxteDJRaDN5RERBR2Q0cXlBbnFZLUZQdzdMRVlDZUl4UHpmQ1FXRVVjTmt5RTQ2bDJ4cUxkalRERTE0bVFOci1EZ1JTb0tOZXBRYXMtWGVBMDM3SXNGeVFEVHNlZW9NWDZXdEFzTjFPZTVtZw?oc=5",
-    "summary": "Small-business grants you can apply for in December The Business Journals",
+    "title": "SBA Launches New Veterans Business Center to Support Idaho Entrepreneurs - Small Business Trends",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYm5HREo3TjZmVFlDYnpIcnZDM2F2dlJvQm9vREV5U2kzb1NJWTRqd05SSjFBUl9FSUtIUFNNVFVManNWTnlBRnpLOEk5X0M4OUV1Y1lBZExXel9kM0VuN2JzVU41LWVPcWZRcS1ydnVsN2VEMWFTT2tTNk0teHdUcS1IamVXRnBFUno0WmgtSjlidXBfcXNaZ083M3VNSWx0U3c?oc=5",
+    "summary": "SBA Launches New Veterans Business Center to Support Idaho Entrepreneurs Small Business Trends",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "A man targeted three small businesses in Atlanta and Decatur early Tuesday - WSB-TV",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa19mc3RDWFkxNUpUS3FDTkxTQUVnaGZWeWpvOWV4UzZLVGdsbjJiTE1zREczN3o4UElOQThEOG40M3p1YUxkcVFtWllzXzlMaGE1b0hyYWlHUUx4bjdXSndfdHRZZ0RFYnJKVF9MdW9OX1NWMG9OME9OaEVOMkZIUmtlU2VzcHM0T01MWDRmcTQzTzNqTzViX1o3ek1ZWVpVMEV2VDZiWk9LZndjUVlPUE9lRldDbUdhYzZwenYzMVBYaGVjTkxlWjlGYWNJSlHSAeMBQVVfeXFMUGFSZTBNWXNQTzI3WDA2VTg4bVRsbW1PTUxvRlZLWE9yV19LRXZScE40U3EwUUpqYkhiZFc4cnBTWG9BZjA0UHFFM0dqUzJJbnF6X1Jmek9ZMUoya3dlOWdadEpFcGV6NnNWazlFbWlmZF85SExJQ1ZsN1VjS1ZIbWIxaHFTSFQ0eTZBMjhyUDE4OUtKclFqYnlsamtucm1FOVpqTVZES1I1bTRzWjFDOXNuTHM2MDhoUUQ5V0xwc0t6akVZN2FCR2N2MFRjMXAyR1RjLWhBc2psQWVCZjJtR0JlMnM?oc=5",
-    "summary": "A man targeted three small businesses in Atlanta and Decatur early Tuesday WSB-TV",
+    "title": "Markey lays out Senate Small Business panel priorities - The Hill",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPak5nT1kyTTRCS254bV9UTTZIWm9TZWFpT01wdWF1d21qZ2RXemxTcS1fdHk3Zy1iRmd3RlpHNEl0Um0xeEdWXzBFTHF3ZkMta1lCRjhySmJYTlJUQ3E4UzZHcUJ3dU81YWJJMmtxZVhDb3ZlS3h2U1IxOWIyMkVmNi1sUThrV1JFODhfWTgzMFg3Qy1YWDFvVlJKdG96TExoT3luZmJxUU45THB2dWx4ZnVB0gG3AUFVX3lxTE9wQTV4ZVVBZkQ0YmI3NzhIN3g5c3NGTXp4eWR1ejdrY1NDekkwT3E4WnNHVlpzTkk3ZmxJeG8zSDJGS3ZHOXg5bWd6YVVJX1VVTTViaEVkSmJUQ0F1OWhoaU9rMEM2cmgtTHpuTWpBSk1NZ05HbWFUNXVsd18xeWdDLU5FZHJtQnhITlY3NHBpUktualdlczAzbTJ3VW9LbG51OTAtblVRdWdIUjVZc0EzRFVWTlZqOA?oc=5",
+    "summary": "Markey lays out Senate Small Business panel priorities The Hill",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "NFIB Jobs Report: Small Business Labor Market Cools but Remains Solid in November - NFIB",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnNWTVI3NGFQa1d2LXYyRDh0SXdZdTlPYUtaMlNLUG1GU0hGNUZnamJXUWhLbi00ZE9nb3ZtVjRMWFJoZ1hON2VrR3I0QUxzWnMtdHRMQWdiSS1XTFpmTTA5VTcyQW9WSjRDN3A0ZlloOF9XV092WVhXc1RrQUltekJUdVNCOEhQX0NPRzY0WV9scGdpekdxM3hBSTZSc3dLTEdGVDJXWTZCVFRHN1o5T0h0ZFhZak9JMklIN1c5V1dldw?oc=5",
-    "summary": "NFIB Jobs Report: Small Business Labor Market Cools but Remains Solid in November NFIB",
+    "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nMW1BeVphM1FLb1ZrR1l6eF9iVmFwOWVvUmZvcllYNlFIQVYwZmJqQ1prcEt3YThZN2J4S1Vqc01qSTA4V3EyYnNRRk1zWEpXbmR4RnRqZUdtTkU?oc=5",
+    "summary": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses BBC",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Holiday vendor pop-ups offer ways to support Kansas City small businesses - Kansas City Star",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TRU16Y2dQM1lyZnRtZVBmaE1DSXdWLWp3V2RIaVl2MUhDVzRtSUlrdFRoNWY4VmR6U1MtSHNVOEFrdnZEcFl4ZGFWbV9JVWJqQk5RSU9vSmNvT21kT3hsMlBpX05rTTBGQk5Z0gFrQVVfeXFMUHBpSjloRkhNd1NZRFBFaFRMVmZnaVZWZEwzRzRqZDlvVEwzQ0Z5VExEc3FlZzFLYWR6aFJLUG9uZXNPeU11eUVSb2d3ZGJQeWFsZmQxQWxGV3FIdXM4Zmh3R0xmV2l1QXNyaFE?oc=5",
-    "summary": "Holiday vendor pop-ups offer ways to support Kansas City small businesses Kansas City Star",
+    "title": "Shop Small: Our Favorite Gifts From Independent Businesses (2026) - WIRED",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WbkxabXV2cU00R1NfMWhKN25hNGJJX2JOOElJRi03QUZKaWRtU1NFbGVKU0ZOcEQ4alhjeUc4TmJOVEgxSFlmTml6ajlOMnYyaDdWVllDT0QzcGI5NUF0M2RvRGNKdw?oc=5",
+    "summary": "Shop Small: Our Favorite Gifts From Independent Businesses (2026) WIRED",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Insurify Launches Small Business Insurance Marketplace to Serve the Entrepreneurs Who Help Power the Nation's Economy - Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdG5PT2tVVE9oQ3Exa3pIbkxqT0tZWVJlZmpsVEktN0NPcmNkTGJwSXRGblNzT0ZxXzFoQ3prVFpuTDltTEhZRFdaZDZVajVWVEwybXVvUFlEbHZINTJmSG9zekdyMzZZbUlQc21MTE1Wdi1PcmUwOEdBWXdLZVMwQ1poQnNmcUtRMnQ5WWNFQVpBT3cySXJReEM0MmZCNXpoMFB5Um5xNzFfaWVWdktzSnd4VUlDZHl3REtrN2ttZ2s1bTB2RmtEQlg4cWE4ZHJMQVZrRDhXVDUwcWZJUlh2M3Q1LXcxYk1VOG5SMVFJRjk3V3Z2N3UtWTU0Mk1ZX2tNT0s4SzNFRTQ?oc=5",
-    "summary": "Insurify Launches Small Business Insurance Marketplace to Serve the Entrepreneurs Who Help Power the Nation's Economy Morningstar",
+    "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejd6OFJ3Z05TYk42SmluVEVZVG9ySXJ6Q05CdVJrRUEzdzlFNHJJOE9uU2JUcWtCMDI5dklHV3E3bExXaXBJV3VUb1kzSm5pWUhwNnlVSTI5Y21CRDFTY3lyM2lhYzFnOWhUSUt0Q1BocXppMkg4eU14LXpTUzM0VlctMWczQmxELXEyWQ?oc=5",
+    "summary": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks The Guardian",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Aerotech Machining's President and CEO appointed to U.S. Small Business Administration's Manufacturing in America Advisory Committee - The Des Moines Register",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZDI4UnVmVWtQblNTQ2c0eWtuUW1CVWlNa0VJN2lxYU4waDBfRmI5d0p2NWlSMnFmT29OTVBRV1ExZTJnNGV3TDRFaXNGbk5Eb0FBT1prcklfcThjaTJFNDJWZmtvT1RKRklWLXZlbWFJdEQ4SkpNNFZkaHY3LTk5ZmdZY3hKMktFemJ2QXlWYWxqNzhfTmszeEowNGxuV2FscjNlNnN2RFd2WE54Mk5YMnRUNmxDZjhkZVY5akNLcjRXdm51eDFIWElLbm1pNndZX01adTdJbEU3Q21JOE1nRTZjTW00VXlfdkk4Y0FtaDIzZzdzUHNsaE1pNXZGZU5QQ3JYS0k4c1pFQlpiRk9Ga0wyZU5tYkZoeHFZ?oc=5",
-    "summary": "Aerotech Machining's President and CEO appointed to U.S. Small Business Administration's Manufacturing in America Advisory Committee The Des Moines Register",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
-    "title": "Despite ongoing tariff challenges, this business owner is expecting \"growth, recovery\" in 2027 - Marketplace.org",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0dNbi1jSERJdjNfR3dCUFpFME5ITGJnQktGbW14Vy1mVEVzNjZoeTl6Uk9GUm0wR1RHZWF1TnkzZm1zMWdBZXpPMVdTbW41TkZHZmdqTFNVWGNDTFVPeXBuSGJXczMxUmhJc0YyOGN1Y2g4SGNHYlNVaG9BNFJhRzBrc1ZVUWxaeEttTmFrZFA5XzhhZTllRHlGNW9NY3JXWmJsWGh0WG5wMUk?oc=5",
-    "summary": "Despite ongoing tariff challenges, this business owner is expecting \"growth, recovery\" in 2027 Marketplace.org",
+    "title": "Grok Bot joins ChatGPT and Claude in targeting small business owners - 9to5Mac",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0hkMG80SUFiaUF0dTRjU3FxT1N1S0xzeE93VlpHNXRaNU1oUE9FVTg3empHT29meURBbnBRVU9kLVUzeGJiUnNfTVp5MFpwczR2T1Qyd0doaWtxeDhmOHZNbF9yMkxxM1JNM0x6WHJwcEhXdzN0YWJuejdsWEMtUWo3MUVuUm1lN2hfRUducW8tNVF1OHVhUXB6S3VyR3BFcnc?oc=5",
+    "summary": "Grok Bot joins ChatGPT and Claude in targeting small business owners 9to5Mac",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
@@ -225,18 +225,18 @@
   },
   {
     "source": "google_news",
-    "title": "Crackdown on freelance working has not improved job security - DutchNews.nl",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFpFWG4xYjlCUWJhcExqZHNIbkJyWGwweGZrb1hDdS1la1FoeUFQS3pEbzE3aGJUd1B3T2hRQl9VenpmSmxwX0dKd2h1NmdrSXBFUy16UGR4Y1RodTYwR294S0ZGNldFQXpWQ3RaQXZpRVB0QktPcl9qM3YxSlJBRWl3TjgzZjlBaTdzT2JiWUhJUnV6QlJWMGxR?oc=5",
-    "summary": "Crackdown on freelance working has not improved job security DutchNews.nl",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
     "title": "Flexibility, Community and Buzzy Briefs: Freelancing Done Differently at ‘We Are Rosie’ - Muse by Clio",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMUFqZkFiWXZ6RGtac0swaGxaMzRjbFcwSU9pZm1SMTFod2kzaVF4bGp3bjVpeVZ3a2tMVnNlTkFwN09VMTJUUUtkWjBoZnhMMS02aXRLWThKN1lCSWZUekpOa3hvQVZ3TDR1dUNYbG4zT0hCbEoyYzF4bWdfS3VRNUFhOFpaSUo4YVVFc0c2OUNLZC1GM0tBVjRYTm12UnFPOVE?oc=5",
     "summary": "Flexibility, Community and Buzzy Briefs: Freelancing Done Differently at ‘We Are Rosie’ Muse by Clio",
     "score_hint": 0.0,
     "opportunity_score": 40.0
+  },
+  {
+    "source": "google_news",
+    "title": "Freelance update: Sabrina Barr - ResponseSource",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXRpVm1rbkZmc2sxZDNRQ3MxLXRyZGJqcU1nQ3JBamxaMmlsdEU2MzdETlpobERSMFA2VklvN180WkVNNkNucGsyMFRVQ0lIRzh5aGdfNE9vVjVtN2NtdzMxb0tnQ3pwVmcxLTZvNEJadUVnZmt0QTFfVE9xOXpHaA?oc=5",
+    "summary": "Freelance update: Sabrina Barr ResponseSource",
+    "score_hint": 0.0,
+    "opportunity_score": 31.0
   }
 ]
