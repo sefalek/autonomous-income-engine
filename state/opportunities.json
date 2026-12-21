@@ -56,14 +56,6 @@
     "opportunity_score": 52.2
   },
   {
-    "source": "google_news",
-    "title": "Small Businesses May Be Counting the Wrong Cost at Checkout - PYMNTS.com",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTlRRWF3dFh4UDAzU0hIUGFBQS12QkxucDJfTy0wd0pZcUMtdGxnS3pVY1NCTVJ4ZG9KaF9FbXRuZ2QzWXBvMDZSRnhSOHotWXZLVjZwNy1jV25DU0xFSGp3NkU5NGN2S2xjb1NpU1dDclN6UFRoOWJyaUhHVG94RTRiUHdPWTJzajRpSm5jSE9JbTQyVk1ZXw?oc=5",
-    "summary": "Small Businesses May Be Counting the Wrong Cost at Checkout PYMNTS.com",
-    "score_hint": 0.0,
-    "opportunity_score": 50.0
-  },
-  {
     "source": "hacker_news",
     "title": "Small business rescue earned banks $10B in fees",
     "url": "https://www.npr.org/2020/04/22/840678984/small-business-rescue-earned-banks-10-billion-in-fees",
@@ -81,9 +73,17 @@
   },
   {
     "source": "google_news",
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcmdjZnVFT083ODUwNW11c1E1b1VlX3ZCUFVfWHR2RnBYVXpJcnpEMklaLW1IWFJVSG1FM1F6NnpCSkVnQk5fbDl0MnlJeGE2NUJac1E5U3BlbXlMWl96M0o3Vk13TFFTS043OTF1OUFjLVVGY05sbDl4TUFqUmp6SlRGM0pRbjA5bmNrcWZya9IBlAFBVV95cUxPOHU5RXcybE9iSkpjOV9XQjQwd1RMRXFqbThONzBiWmMwSXFVUHhpRWpGaEwyZ19zSjZpYzVkTmgxUnVTczVUU2JNcDNNcm9yazU2UTg0WXJfSEFRYzRfalJ6N2tDM2ZhLTVJZWxpZEo1VDh0WHRIajUtenlrX2w4bUs2M1IyNUFvT2tQR09ETWYtWVBo?oc=5",
-    "summary": "Small businesses are betting against their own losses. Here’s how it could pay off CNBC",
+    "title": "Here’s how Philly-area small businesses compete with big retailers during the holiday season - Inquirer.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1BOY2FkWlJ5REpSSlAtSzZDazFMQmxjUko5ZnVZQVRBelIzRkViMFpTbW9zT2QtcGxsbTRScnlkU1RYZ0xnVHI5Yld6cmZjenN4WndJZHIyWVNOYWxzbmhfS0cwdjBoZHRVVzlUQnpWazlsM1FrOVVSVnVLVGk1ZVdYYVJibEU1X052cmFXTllEby1Najk4TE1OZGdCRVBDT3ZkZmRPMlZSYjF2UEd0YVBybw?oc=5",
+    "summary": "Here’s how Philly-area small businesses compete with big retailers during the holiday season Inquirer.com",
+    "score_hint": 0.0,
+    "opportunity_score": 46.0
+  },
+  {
+    "source": "google_news",
+    "title": "How AI and Data Centers Are Powering Local Economies - U.S. Chamber of Commerce",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmJsYk10aHF3VzkzdGswaHZNcHV0aWhMTnBZMXRhZVNwYXkxS0dFWDhKbFRCWmJzRXRKUm9sOThPOFZkZ0prWDFsaVBvRDJBOFR3eElfamxZTHJQems2QllhSkd0VkVLTkZCcTdHeGFhTVhlZlE5YmlDN0V3M0ZLS1UyRlllRzJ4d3V6S1A1MWNOYjhxdHllcmlEdU5wc3pEM3E0R1lpdngzaVdOU0t4dXBVM1JGdGM?oc=5",
+    "summary": "How AI and Data Centers Are Powering Local Economies U.S. Chamber of Commerce",
     "score_hint": 0.0,
     "opportunity_score": 46.0
   },
@@ -92,6 +92,14 @@
     "title": "Freelancing and AI: How to leverage tools without compromising ethics — or creativity - Association of Health Care Journalists",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1JEelRLbnV4eXdteUJZOFVPcHJnZm1kSENHdGswWTF2ZnRsTHBlemFSajE4c2psTDFvTk9UeXJjTk1KdngxNFdoYmRBX0N3WTJlc2ZHd0FUeDRzMUJfOFNZaERmeFVUTldZUlpkWXJla0pjWWNQQkN0NFJKM3M3Z1lEaktET0huTGpIN01lYnU2QmVsejNyZ093OHE2RkRsTWtaazNHZVY3d2VMTDUybk14OWp5cWx6UXpLUkVQYU96NTg?oc=5",
     "summary": "Freelancing and AI: How to leverage tools without compromising ethics — or creativity Association of Health Care Journalists",
+    "score_hint": 0.0,
+    "opportunity_score": 46.0
+  },
+  {
+    "source": "google_news",
+    "title": "Opinion | Freelance journalism can be brutal. Here’s how successful writers make it work - Poynter",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmJ2bFdsN0FPTVpqX3RoYWVUT2ZtZ2R6Qi04T2hOTHpSNmlySVR6dGk4cnNOV1dRRDE1dENGVWhBYl9ib1lVRW5MRTZNR2piVlJvQ1czV1hoSHB0S240ZEtHVzNrcjBheTBIWDZiLTdJVmszTk5XZkFMd21CQlBPRjZfNERnSFFuamc?oc=5",
+    "summary": "Opinion | Freelance journalism can be brutal. Here’s how successful writers make it work Poynter",
     "score_hint": 0.0,
     "opportunity_score": 46.0
   },
@@ -105,49 +113,57 @@
   },
   {
     "source": "google_news",
-    "title": "LegalZoom Acquires Nav to Bring Business Credit and Funding Readiness to Small Businesses - GlobeNewswire",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVEZSbFlrakF3LURyenBCamtfSk0xNmdTS1JnZC1MejJwTjB6Sk5Bd3M4WXlWeFdVRDBSWWN3U1V1M2NkdWJ1QkVFVS1UVlZZQ2xtQXZEX253UVN1V1N2QUpSdHptdUdBLXZaRFBucGtMUHdfU2lvMUhTNGtjYWhYRmFYSEFNMmFnVnQyVTVacm5NazI4QzZPZ2tsV0RpUTdUTkpKZkVSYmdMR1VRYkI0dFI5SmF4bWtVX0xGeTM3SXktYTJNQmFzNzFOWjMxamtIU2V0a2hPNjVhdlZrbkJ6NFp6dnlLWTBKeGdmc2VESWxkWDA?oc=5",
-    "summary": "LegalZoom Acquires Nav to Bring Business Credit and Funding Readiness to Small Businesses GlobeNewswire",
+    "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
+    "summary": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace Bloomberg.com",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "15 Business Ideas You Can Start From Home In 2027 - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTVmYWVaRHVrTS1CU3FEeVlyYTJSX2g0M3B3VU54V1o0Z0dvZUVlZVpJVGVPVlU2Mk82WFprbEY4bVllcVRSTzlLak1WNFZCaFhQVjgtWlRsUnpEYUs4TDdtVEY0LUtYU0tBYWt6T1RnZ2ozSTZHQzFIcGwxV19iY3pGN0ZUaE9ZTXpHMUpIdDlfYUFTYTkzOWtfYVY3cG9Bd1E?oc=5",
-    "summary": "15 Business Ideas You Can Start From Home In 2027 Forbes",
+    "title": "Slower sales for Weber County holiday market vendors reflect tough year for small businesses - FOX 13 News Utah",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSWlKaXJ4RHFjdGxlOEw3RE1WdzVlc0ozX0ROWi14R3BMS2ZaQlpmXzhocU50X0ZhN3VVbEZqSVhfNUJRcDhLbXRPYlZDcTVxUHRheHN6UEZqemVmSF81QVFaVHFYdkx1cUZmYk05aWlJbUphcFZiTVVEaDN2VzloZ00tWW9HUnlsT1doQjctN1ZyTjR1eGg1bEFfalZUSFc3NnItZmU3eFVBeUVlSThCYURJNnppTm1TZXdjZ0tEMjVuQWJpbGdGaThaQXluZGdXTW9NVHVB?oc=5",
+    "summary": "Slower sales for Weber County holiday market vendors reflect tough year for small businesses FOX 13 News Utah",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "St. Paul toy store refuses city’s Good Neighbor Small Business Award - Bring Me The News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQajFqd0FINWlJUmdkWUxtenNWeGIxOTlMR2dDdWk1TUQ5LXFRSC1vbGVaSWN1RjNWYS1xMk91Yk4xb0Z5NVMwNms5Ym9JTEZ4cHgtWG1GM2pFMGFMWklkbmpMZURSbVh6M1g0RmpzTFBkdVBjOUlTYTBLaEFjX1Q3SDdpcmJyb1NuaEtXWkpFUm9lY2pmM2hMbFpQcXoydkhhWnNxNkE4aUY5VHB1dXlCNlRyWQ?oc=5",
-    "summary": "St. Paul toy store refuses city’s Good Neighbor Small Business Award Bring Me The News",
+    "title": "Small businesses in New York City size up new delivery law Amazon has pushed back on - Business Insider",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnRkazFlMjdSRzl2ZUZxbHNsZ0w5VlVVM3dQVjc0T1MtT0hhandzWndBdXJqT05xbTMzU19FUUE4cTZCWE1OVE5aSVRSMWpmTFl1a0hBdjNTR3VRUGtWVERZbDM5dHFqbzh5VEluNW04OThfaEZxN09OYmsyZ1I2WjEtN2hkMEhYMmdWT3paekVmaTBIbnNkUXVCdnhycm1mazJoakxMNA?oc=5",
+    "summary": "Small businesses in New York City size up new delivery law Amazon has pushed back on Business Insider",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "$19.2 million storage facility for small businesses set to open in Hicksville in April - Newsday",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnhnTS1iQ3pRZmNrR0JrLURrYS1RZmpFa3kzbmczSjUtMGpsRlpiVnE4VlZpSTBoQkR0WkltVW9kVTYtT0ZqdnhSa2NOdVBnS0JKQWJxbUVNcHNSUGZCbUw5U3c3WEFLN3RWUjJMSGF0SlYxT0xMcGxxWjExRjVnM1ZpX2V2bk9PTE44MTJzdUlSSFdiZ3dF?oc=5",
-    "summary": "$19.2 million storage facility for small businesses set to open in Hicksville in April Newsday",
+    "title": "Need2Know: Loans available for small business; Next generation of family ownership announced; SiteOne Landscape Supply Prescott location open - Prescott Daily Courier",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTXUyazVUeEswOTYyRC1wakNla1NKbFZ5UjVua2tEYTB6RXJjSVRoX0tQQVpaWXRqeDFvQm82SVAyV2MzWWlOc1RTZmxzUnhVbVY1d245RW1IUjFjajhlNmM3Y2NjUHY1NHJOT1ZrVkJFTGRkVTJycnJUNWxPWDFZZy1Ob082aW9rYWYzVWhscDRKdWJJc1NrcjhQVndTcDJEWjBDd01XRFd3Qjh3TEdSZmRKMUJ0Ui0za0s4NnhzajBwMGVUYW5MQVVCQ01oWmJPN3ktZWlzR29nRFFJVkwxZW1kQUJrVnU5YXFfc1dpck1uV3ZPVm9YekpnczdjZE1PcW5TMndXcnAxcUlzLXd3blVMWENCa2stNFJOMXppS040eF95T3JGSm1TQWU?oc=5",
+    "summary": "Need2Know: Loans available for small business; Next generation of family ownership announced; SiteOne Landscape Supply Prescott location open Prescott Daily Courier",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "iHeartMedia Makes A Play For Small Business Ad Dollars. - Insideradio.com",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTE5Ya2dneTRoS0Z5Q0FlYlBKX2JSdVY3LVdKS3EyVmhCZUNYcG5Pc1dpSFIyb00xQlNZaFBWeUVyWlFNN1ZDU0ZWWVV2UThpZVZ0WkJRcDBfUWdRWlZ1SGlxYVp5b0NZWWo4UlItVC1UWTh6bkktRDNZVmFaS0owblZSeElZZ2x3TWhpTzVoUUtac2g5UWFJc21OMGIwaF91LXF4UGVYN01lMU5hYWZxSFQwb1VqLXRtd0I1djN2ck5pNlVTWnNpT2JBLU44WTV2ODI4?oc=5",
-    "summary": "iHeartMedia Makes A Play For Small Business Ad Dollars. Insideradio.com",
+    "title": "AI Agent Use Surges at Work, but Frontier Firms Pull Further Ahead - Small Business Trends",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVZfQ0EtVGpoeXhPR1dudWtaYU1fLTVxMlVpbGRDTjFseXFMUEJRTDRCc0xMVGRTaXI0c1F6UGxhMDZENjlZV0lxQU5oVVlXS2lMZEVYaEZjWFppSzAwX1pMMjlYTVFYOUM0ZW5GamNLN2NzVFUzcVRrRnlrUmk0OUVIQmpQaDJfTDhkcWhaRTJmSmFQVE9RMQ?oc=5",
+    "summary": "AI Agent Use Surges at Work, but Frontier Firms Pull Further Ahead Small Business Trends",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "Michigan Minimum Wage Reaches $15 January 1 — What It Means for Workers and Small Businesses - Moody on the Market",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjZrMVRvOWx1VjRrZjRPNDRoSEtqcDdfbFNxZUNkRlM1S0tGeGVGaElqWEJYZF9IRjZteDJUd29wSEdtbXJNWHk0WHcwYUdxcUhpbWlJNmlBX2ZtZ0N6c3F3SXBBVXduS2hXLXA1NnhzWUVhWUI4Uzl6N3ZmblVBaEpsbDZwU0hxdktrcnlNdlBPRkFoZ1FFOXJ6c0VMamtwRk1Qc1VyNzd1UkFnX200ZGVPOXduVWlFYno1TDZXdmc?oc=5",
-    "summary": "Michigan Minimum Wage Reaches $15 January 1 — What It Means for Workers and Small Businesses Moody on the Market",
+    "title": "Raleigh small businesses face S-Line uncertainty - ABC11 News",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEJRcE8wSjdtSUJrOTlqY1dDWG95NHdod2lkQVloYTVoM3hnTEh3STN6d0xPMG53NkY1SUpxUlpyLWRrUnhnTHQzQS1ibGE2VGx4X25KNHJOMU5vXzNVLTh3RmJYMmJSNmFkNUdSWXZmYktxeUcxS08ta1JfczZmMndDeUtzd9IBiwFBVV95cUxPVi1FcVNHbFpUdEFPY055ZWhpWkxINVdkT0dEa0xMbXc3OUNtSjFwNXNxNDNRSGYzdzIyUmFfbG5Cazl3NjJwNExTeGNEcVU0TURXQ3gxcXlXelZ6eWhiQ3pXZ0JwV3VIUFl6c0U4WTZSY1ROdERGenVSdlhhX3MwS3lJcld4amd1RUJR?oc=5",
+    "summary": "Raleigh small businesses face S-Line uncertainty ABC11 News",
+    "score_hint": 0.0,
+    "opportunity_score": 40.0
+  },
+  {
+    "source": "google_news",
+    "title": "In the shadow of the debates about the future, local small businesses are using AI to improve efficiency - Post Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjB0Ty1JTzktVFEwdk1sZnhnalRIQjZlcUlLYi1yOE9XRTJLMTVVeHFBbEF6SVpCakREU2lMN09ETlhEeDcxU0dLSjFTd1RoZjhoY0pRcF92T2dFYld6UUxPTW0zZnJFelZCWTBQUU8tZm1Wc3NSdjR0R3c0U2Z4NEJESDZ2YUtlb0I4VjM3a05WbS0wXzBQVTF5SmdfRm1GQ0xwVzdZa0xRa2F6MWl0Z3R2MkQzLS1FOERISkJfWDMzRlUtYXlOR1JnZFBQRmQwTDk2S3piRWU?oc=5",
+    "summary": "In the shadow of the debates about the future, local small businesses are using AI to improve efficiency Post Bulletin",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
@@ -161,9 +177,9 @@
   },
   {
     "source": "google_news",
-    "title": "AI Helps Fuel Small Business Optimism Heading Into 2027 - U.S. Chamber of Commerce",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTlDQngyX0dDUGdQcG5XbG1LN1k5RkRyOTN2UzF4YU9ydHZJY3RsUGtzR2x0STdQeS1rbUh0MjRzdi1DSjBNdS15STVHNzVtakxWd2FOcUlxOWJ4ZzRVLTJpLUppQkNWTVRoM0RzNGZNcVBCdnF0SkxsUHBHYzFYVEkwOS1FYzR1NVFvdUFTNUk2MVl4bDEySWlrcmc?oc=5",
-    "summary": "AI Helps Fuel Small Business Optimism Heading Into 2027 U.S. Chamber of Commerce",
+    "title": "‘Girl Designer’ is all about freelancing as an artist - Indie Games Plus",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xVno4ZG9ic3pTZTNRR19vcDR4UmxsaWl2aVdraG5KeUJwckd5dGRvRXVXV01ZLXZDWG9XMGNmQTVDNUN0VlEyVTZFaURjMmpoM3NRREpEUlFwa3NNb3c?oc=5",
+    "summary": "‘Girl Designer’ is all about freelancing as an artist Indie Games Plus",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
@@ -177,14 +193,6 @@
   },
   {
     "source": "google_news",
-    "title": "LMC to offer online courses for freelancers and gig workers - Moody on the Market",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjBKRExOUXVtSEZUTnVBZ2NKQ3l5UVh2YXctUjZBZEVCYnV0M0Q4a2kzQ0ZwbDRDbmkyelBMLWItVjNKcmJoSWJ6bVVtUGZvT1BfYUk2MVYyMWVJNGN3RFhZam16SmVWcGVYUGdaM19XSzBTWXFVajk0LWxFUGJDZmRwcW9GbFNSRXRhOENNc0Z3Y2E2cm5hRg?oc=5",
-    "summary": "LMC to offer online courses for freelancers and gig workers Moody on the Market",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
     "title": "Work at the Frontier: AI’s effect on freelance work - OpenAI",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jbjZqUWRlTUJ3MkZPVlYzd2hSb3A2aDlBOG5zckhFZjVEZFlQc3diU0lxOVhwLUFHTnNRMy1SSlgyRGxhOVpsV2w4MHNFOElOSFBQRlNnSDV4eDloc2V0R3lnUQ?oc=5",
     "summary": "Work at the Frontier: AI’s effect on freelance work OpenAI",
@@ -193,25 +201,9 @@
   },
   {
     "source": "google_news",
-    "title": "New DOL rule says, yes, freelancers are freelancers - Competitive Enterprise Institute",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9feXYzY08xam1WUE54SkdNSnVRSG5pYVV0MENXY2lHN1VMRXhTcmsyZzdHTUFDb01FNkNpb2N1RHFSbWJLdDFlel9mOERpc2RuS3lDdXlNNTFNLTJMM2FwckhoS0E5cWNxcDFqaXhKOFB4aURqQUkxSmxPWQ?oc=5",
-    "summary": "New DOL rule says, yes, freelancers are freelancers Competitive Enterprise Institute",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
-    "title": "Bangladesh slashes red tape to capitalize on freelancing boom - Nikkei Asia",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN016REJUODdYMGVKTUFkd3ZxQUFJOHlyQk5kZnozTnFVNDZrNl84OEpmRHJqSEtEbFNCSDlTUWxNNmhTdG5XOTNXWXZGWlpDX2FYVENvbFV3WjVfTzRITldpWWY1WkdjQ0VRRnRrQkhGMlpPc3RFVDBsY3A4cktXeXg2V0xKcDE3UWFlRTJ1VkI5dWFQNS1ZQlVYM3IxQ29PckhOeVhhVTBrdzQ?oc=5",
-    "summary": "Bangladesh slashes red tape to capitalize on freelancing boom Nikkei Asia",
-    "score_hint": 0.0,
-    "opportunity_score": 40.0
-  },
-  {
-    "source": "google_news",
-    "title": "Freelance Buffalo Is Coming Back with “Get booked. Get paid.” - Buffalo Rising",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3NTQ3I3anNBc2dQOE5fWmVzSWZWbjhFSlF4ZkFCMWhmSElEZHdZRWFCa2tzSGR6eThqV1poaklfVldyNm9VejVSYUE0VVlXTXA1SUZQSktlX1NKYnRaLW1iVmNBNDFhdE9RVTVqcEVXOFJaenhoRkV2R2hJVkVhUHV4VWlSZnB5RUNIT19iYjYtQ1c0NWVmem5VTW0?oc=5",
-    "summary": "Freelance Buffalo Is Coming Back with “Get booked. Get paid.” Buffalo Rising",
+    "title": "7 money questions before becoming a freelance marketer - ContentGrip",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1hXYTNoWjVfTGw4NUtXWTMxSHBvQXc0dnNUV0lLUlRCX0pWb284WE9oSnN6WnAxZDlWRlViSmlFS2s1amd0cEFfNjY4d2hDblRFZXNXTGxad3Q3c1VYbTlyeUlSNVlIRE14dmh3bUVHZ2lzMTE3QkZOZHE1N2dUeg?oc=5",
+    "summary": "7 money questions before becoming a freelance marketer ContentGrip",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
@@ -225,18 +217,26 @@
   },
   {
     "source": "google_news",
-    "title": "From Film Sets to Freelancers: Blockchain Ideas for U.S. Startups - www.entrepreneur.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXVBUV9KRlhZRXp4WnNTejlWU1BkdEpiZU5CbmJHSjdTN0lBOXV1THprbzdoNml1NlBKSjFldWRQTXZuN1V2Qy1mNnBjQkFiaUFHck93cFVEaXAyT3YxaEVCSllsc2FtdlVLZ3NJMnRTX3FsR2VTUG14WVhzRXdvY0VZYzk5VW5Cd1VhV1hJSWZLR3BGdGhYUTFTNGx2UmpzN0hrVzFiYm56WWJmNkdTSA?oc=5",
-    "summary": "From Film Sets to Freelancers: Blockchain Ideas for U.S. Startups www.entrepreneur.com",
+    "title": "LMC to offer online courses for freelancers and gig workers - Moody on the Market",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjBKRExOUXVtSEZUTnVBZ2NKQ3l5UVh2YXctUjZBZEVCYnV0M0Q4a2kzQ0ZwbDRDbmkyelBMLWItVjNKcmJoSWJ6bVVtUGZvT1BfYUk2MVYyMWVJNGN3RFhZam16SmVWcGVYUGdaM19XSzBTWXFVajk0LWxFUGJDZmRwcW9GbFNSRXRhOENNc0Z3Y2E2cm5hRg?oc=5",
+    "summary": "LMC to offer online courses for freelancers and gig workers Moody on the Market",
     "score_hint": 0.0,
     "opportunity_score": 40.0
   },
   {
     "source": "google_news",
-    "title": "LymeLine Seeks Experienced Freelance Reporters - LymeLine.com",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcENlMzlKSHRDZnBob2NveEFZME1BWnpEeEk4dW1rOWZRN0kwMFRZeWdJSDh2NmdvOUhIQ184LXkzXzNLYmtRRDlyUXV1WXEwTG5hZEhFY3VHMDZlT2JJTUQxVHg5TzJySGl4MDFicURrZl80ZU9HZlVYTUFETkZ0ZE5n?oc=5",
-    "summary": "LymeLine Seeks Experienced Freelance Reporters LymeLine.com",
+    "title": "Bangladesh slashes red tape to capitalize on freelancing boom - Nikkei Asia",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN016REJUODdYMGVKTUFkd3ZxQUFJOHlyQk5kZnozTnFVNDZrNl84OEpmRHJqSEtEbFNCSDlTUWxNNmhTdG5XOTNXWXZGWlpDX2FYVENvbFV3WjVfTzRITldpWWY1WkdjQ0VRRnRrQkhGMlpPc3RFVDBsY3A4cktXeXg2V0xKcDE3UWFlRTJ1VkI5dWFQNS1ZQlVYM3IxQ29PckhOeVhhVTBrdzQ?oc=5",
+    "summary": "Bangladesh slashes red tape to capitalize on freelancing boom Nikkei Asia",
     "score_hint": 0.0,
-    "opportunity_score": 35.8
+    "opportunity_score": 40.0
+  },
+  {
+    "source": "google_news",
+    "title": "Consumer Alert: Be Cautious When Hiring Freelancers Online - NCDOJ (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFdMZm9qb1l4REx6WTExR19YbGxxcTlPZm5xekVQcVljN1NMV0ZhMHk3VnVNb09mSlk4U1JpY2pZTTlvMk9veXZPOVpEZWJTYW9fZVd1cGk2bnRQSFdrSnE3eDFLdzEyMTBDNDRSR0F1Q0l5N041LVhMNGVmWnlvQkFR?oc=5",
+    "summary": "Consumer Alert: Be Cautious When Hiring Freelancers Online NCDOJ (.gov)",
+    "score_hint": 0.0,
+    "opportunity_score": 40.0
   }
 ]
